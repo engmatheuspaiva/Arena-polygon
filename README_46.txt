@@ -1,0 +1,1 @@
+Technician aprovado. Integração Alpha 0.46: modelo V4, efeitos e gestos adaptados ao motor. IA anterior preservada. Sem teste em iPhone; efeitos e colisão não são reprodução pixel a pixel do estúdio.

@@ -1,0 +1,1 @@
+Character V4 + Movement V2. Voo permanente. Exportação modular da demonstração: geometria, estado e atualização de movimento; não inclui interface canvas nem mapa completo. Limites e árvores da arena de teste.
